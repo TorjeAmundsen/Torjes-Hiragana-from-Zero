@@ -89,14 +89,17 @@ CSS = """
 .cat { position: relative; display: inline-flex; align-items: center; gap: 6px; background: rgba(0,0,0,.06); border-radius: 999px; padding: 3px 12px; }
 .help { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px;
         border-radius: 50%; background: rgba(0,0,0,.12); font-size: 11px; font-weight: 600; cursor: pointer; outline: none; }
-.tip { display: none; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); padding-bottom: 8px;
+.tip { visibility: hidden; opacity: 0; transition: opacity .15s, visibility 0s linear .35s; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); padding-bottom: 8px;
        width: 260px; max-width: 80vw; font-weight: 400; z-index: 1; }
 .tipbox { display: block; background: var(--canvas-overlay, #fcfcfc); color: var(--fg, #18181b); text-align: left;
           border: 1px solid var(--border, #c4c4c4); border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.15);
           padding: 10px 12px; font-size: 13px; line-height: 1.4; }
 .tipbox .more { display: block; margin-top: 6px; }
 .tipbox a { color: var(--fg-link, #1d4ed8); text-underline-offset: 2px; }
-.help:hover .tip, .help:focus .tip, .help:focus-within .tip { display: block; }
+.help:hover .tip, .help:focus .tip, .help:focus-within .tip { visibility: visible; opacity: 1; transition-delay: 0s; }
+/* Moving the mouse from the ? up to the tooltip crosses a strip of the pill. This invisible box covers that strip so the
+   ? stays hovered, and the delay above keeps the tooltip open a moment longer if the mouse still slips off. */
+.help:hover::before { content: ""; position: absolute; left: 0; right: 0; bottom: 50%; height: 24px; }
 
 .nightMode.card, .nightMode .card, .night_mode .card { background: var(--canvas, #2c2c2c); color: var(--fg, #ececee); }
 .nightMode .panel, .night_mode .panel { background: var(--canvas-elevated, #363636); box-shadow: none; }
