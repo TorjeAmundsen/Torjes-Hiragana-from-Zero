@@ -1,0 +1,229 @@
+# Torje's Hiragana from Zero: every card, in teaching order.
+#
+# A line starting with "@" begins a card:
+#   @kana|romaji|section|note about the kana|recording of the kana
+# The next line is the card's example word:
+#   word in hiragana|usual spelling|meaning|word type|note|highlight|recording of the word
+# Note, highlight and the recordings can be left empty.
+#
+# The section is basic, sokuon, long, dakuten or youon.
+# Word types are codes from cardlib.py, such as N for noun, AN for adjectival noun and VG for godan verb.
+# The example word may only use kana from its own card or earlier ones. verify_cards.py checks this.
+# Long-vowel cards teach a spelling pattern, so the highlight field says which part of the word to colour.
+# Recordings are file names in audio/. audio/CREDITS.md says where each one comes from and its licence.
+
+# --- basic ---
+@い|i|basic|いい is said as one long い (ii). Long vowels get their own cards later.|hfz-i-sound.mp3
+いい|いい|good|ADJ|||hfz-i-word-ii.mp3
+@え|e|basic||hfz-e-sound.mp3
+いえ|家|house, home|N|||hfz-e-word-ie.mp3
+@あ|a|basic||hfz-a-sound.mp3
+あい|愛|love|N|||hfz-a-word-ai.mp3
+@お|o|basic||hfz-o-sound.mp3
+あおい|青い|blue|ADJ|||hfz-o-word-aoi.mp3
+@う|u|basic||hfz-u-sound.mp3
+うえ|上|up, above, on top|NP|||hfz-u-word-ue.mp3
+@か|ka|basic||hfz-ka-sound.mp3
+かう|買う|to buy|VG|||hfz-ka-word-kau.mp3
+@こ|ko|basic||hfz-ko-sound.mp3
+ここ|ここ|here|DIR|||hfz-ko-word-koko.mp3
+@く|ku|basic||hfz-ku-sound.mp3
+いく|行く|to go|VG|Its て-form is いって, the one exception in its group.||hfz-ku-word-iku.mp3
+@き|ki|basic||hfz-ki-sound.mp3
+えき|駅|station|N|||hfz-ki-word-eki.mp3
+@け|ke|basic||hfz-ke-sound.mp3
+いけ|池|pond|N|||hfz-ke-word-ike.mp3
+@た|ta|basic||hfz-ta-sound.mp3
+うた|歌|song|N|||hfz-ta-word-uta.mp3
+@て|te|basic||hfz-te-sound.mp3
+て|手|hand|N|||hfz-te-word-te.mp3
+@と|to|basic||hfz-to-sound.mp3
+おとこ|男|man|N|||hfz-to-word-otoko.mp3
+@ち|chi|basic|Romaji "chi", not "ti".|hfz-chi-sound.mp3
+くち|口|mouth|N|||hfz-chi-word-kuchi.mp3
+@つ|tsu|basic|Romaji "tsu", like the end of "cats".|hfz-tsu-sound.mp3
+つき|月|moon|N|||hfz-tsu-word-tsuki.mp3
+@さ|sa|basic||hfz-sa-sound.mp3
+あさ|朝|morning|N|||hfz-sa-word-asa.mp3
+@す|su|basic||hfz-su-sound.mp3
+すき|好き|liked; (to) like|AN|||hfz-su-word-suki.mp3
+@し|shi|basic|Romaji "shi", not "si".|hfz-shi-sound.mp3
+した|下|under, below|NP|||hfz-shi-word-shita.mp3
+@せ|se|basic||hfz-se-sound.mp3
+せかい|世界|world|N|||hfz-se-word-sekai.mp3
+@そ|so|basic||hfz-so-sound.mp3
+そと|外|outside|NP|||hfz-so-word-soto.mp3
+@な|na|basic||hfz-na-sound.mp3
+さかな|魚|fish|N|||hfz-na-word-sakana.mp3
+@に|ni|basic||hfz-ni-sound.mp3
+にく|肉|meat|N|||hfz-ni-word-niku.mp3
+@ぬ|nu|basic||hfz-nu-sound.mp3
+いぬ|犬|dog|N|||hfz-nu-word-inu.mp3
+@ね|ne|basic||hfz-ne-sound.mp3
+ねこ|猫|cat|N|||hfz-ne-word-neko.mp3
+@の|no|basic||hfz-no-sound.mp3
+いのち|命|life|N|||hfz-no-word-inochi.mp3
+@ま|ma|basic||hfz-ma-sound.mp3
+なまえ|名前|name|N|||hfz-ma-word-namae.mp3
+@め|me|basic||hfz-me-sound.mp3
+あめ|雨|rain|N|||hfz-me-word-ame.mp3
+@も|mo|basic||hfz-mo-sound.mp3
+くも|雲|cloud|N|||hfz-mo-word-kumo.mp3
+@み|mi|basic||hfz-mi-sound.mp3
+うみ|海|sea|N|||hfz-mi-word-umi.mp3
+@む|mu|basic||hfz-mu-sound.mp3
+むし|虫|insect, bug|N|||hfz-mu-word-mushi.mp3
+@は|ha|basic|When it's the particle は, it's read "wa".|hfz-ha-sound.mp3
+はな|花|flower|N|||hfz-ha-word-hana.mp3
+@ひ|hi|basic||hfz-hi-sound.mp3
+ひと|人|person|N|||hfz-hi-word-hito.mp3
+@ふ|fu|basic|A soft sound between "f" and "h".|hfz-fu-sound.mp3
+ふく|服|clothes|N|||hfz-fu-word-fuku.mp3
+@へ|he|basic|When it's the particle へ, it's read "e".|hfz-he-sound.mp3
+へた|下手|bad at|AN|The opposite is じょうず (good at).||hfz-he-word-heta.mp3
+@ほ|ho|basic||hfz-ho-sound.mp3
+ほし|星|star|N|||hfz-ho-word-hoshi.mp3
+@ら|ra|basic|The ら row sounds between "r" and "l", like a quick tap of the tongue.|hfz-ra-sound.mp3
+そら|空|sky|N|||hfz-ra-word-sora.mp3
+@り|ri|basic||hfz-ri-sound.mp3
+もり|森|forest|N|||hfz-ri-word-mori.mp3
+@る|ru|basic||hfz-ru-sound.mp3
+くるま|車|car|N|||hfz-ru-word-kuruma.mp3
+@れ|re|basic||hfz-re-sound.mp3
+これ|これ|this (thing)|DIR|||hfz-re-word-kore.mp3
+@ろ|ro|basic||hfz-ro-sound.mp3
+ところ|所|place|N|||hfz-ro-word-tokoro.mp3
+@や|ya|basic||hfz-ya-sound.mp3
+やま|山|mountain|N|||hfz-ya-word-yama.mp3
+@ゆ|yu|basic||hfz-yu-sound.mp3
+ゆき|雪|snow|N|||hfz-yu-word-yuki.mp3
+@よ|yo|basic||hfz-yo-sound.mp3
+よむ|読む|to read|VG|||hfz-yo-word-yomu.mp3
+@わ|wa|basic||hfz-wa-sound.mp3
+わたし|私|I, me|NI|||hfz-wa-word-watashi.mp3
+@ん|n|basic|Never starts a word.|hfz-n-sound.mp3
+にほん|日本|Japan|N|||hfz-n-word-nihon.mp3
+@を|o|basic|Only used as a particle, and read "o". It marks what an action is done to.|hfz-wo-sound.mp3
+きを つけて|気を付けて|take care! be careful!|PHR|||hfz-wo-word-kio-tsukete.mp3
+
+# --- sokuon ---
+@っ|(double consonant)|sokuon|Small っ isn't read "tsu". It's a short pause that doubles the next consonant: きって = kit-te. Compare きて (come!) with きって (stamp).
+おっと|夫|(my) husband|N|||hfz-small-tsu-word-otto.mp3
+
+# --- long ---
+@ああ|ā (long a)|long|An あ-sound followed by あ is held twice as long.
+おかあさん|お母さん|mother|N||かあ|hfz-aa-word-okaasan.mp3
+@いい|ī (long i)|long|An い-sound followed by い is held twice as long. Length changes meaning: いえ (house) vs いいえ (no).
+ちいさい|小さい|small|ADJ||ちい|hfz-ii-word-chiisai.mp3
+@うう|ū (long u)|long|An う-sound followed by う is held twice as long. Later you'll see it after small ゅ too: きゅう (kyū).
+くうき|空気|air; the mood (of a room)|N||くう|hfz-uu-word-kuuki.mp3
+@えい / ええ|ē (long e)|long|A long え is usually written えい (とけい = tokē), but in a few words ええ (おねえさん).
+せんせい|先生|teacher|N||せい|hfz-ei-word-sensei.mp3
+@おう / おお|ō (long o)|long|A long お is usually written おう (おとうさん = otōsan), but in a few words おお (おおきい). Length changes meaning: とり (bird) vs とおり (street). Later you'll see it after small ょ too: きょう (kyō).
+おとうさん|お父さん|father|N|Pairs with おかあさん (mother).|とう|hfz-ou-word-otousan.mp3
+
+# --- dakuten ---
+@が|ga|dakuten||hfz-ga-sound.mp3
+がっこう|学校|school|N|||hfz-ga-word-gakkou.mp3
+@ぎ|gi|dakuten||hfz-gi-sound.mp3
+みぎ|右|right (side)|NP|||hfz-gi-word-migi.mp3
+@ぐ|gu|dakuten||hfz-gu-sound.mp3
+およぐ|泳ぐ|to swim|VG|||hfz-gu-word-oyogu.mp3
+@げ|ge|dakuten||hfz-ge-sound.mp3
+げんき|元気|healthy, energetic|AN|||hfz-ge-word-genki.mp3
+@ご|go|dakuten||hfz-go-sound.mp3
+えいご|英語|English (language)|N|||hfz-go-word-eigo.mp3
+@ざ|za|dakuten||hfz-za-sound.mp3
+ざんねん|残念|too bad, a pity|AN|||hfz-za-word-zannen.mp3
+@じ|ji|dakuten||hfz-ji-sound.mp3
+じかん|時間|time; hour|N|||hfz-ji-word-jikan.mp3
+@ず|zu|dakuten||hfz-zu-sound.mp3
+みず|水|water|N|||hfz-zu-word-mizu.mp3
+@ぜ|ze|dakuten||hfz-ze-sound.mp3
+しぜん|自然|nature|N|||hfz-ze-word-shizen.mp3
+@ぞ|zo|dakuten||hfz-zo-sound.mp3
+かぞく|家族|family|N|||hfz-zo-word-kazoku.mp3
+@だ|da|dakuten||hfz-da-sound.mp3
+ひだり|左|left (side)|NP|||hfz-da-word-hidari.mp3
+@ぢ|ji|dakuten|Sounds the same as じ. Rare: mostly in words where ち gets a ゛, like はな + ち.|hfz-di-sound.mp3
+はなぢ|鼻血|nosebleed|N|||hfz-di-word-hanaji.mp3
+@づ|zu|dakuten|Sounds the same as ず. Mostly in words where つ gets a ゛, like つ + つく.|hfz-du-sound.mp3
+つづく|続く|to continue|VG|||hfz-du-word-tsuzuku.mp3
+@で|de|dakuten||hfz-de-sound.mp3
+でぐち|出口|exit|N|||hfz-de-word-deguchi.mp3
+@ど|do|dakuten||hfz-do-sound.mp3
+みどり|緑|green (the colour)|N|||hfz-do-word-midori.mp3
+@ば|ba|dakuten||hfz-ba-sound.mp3
+ことば|言葉|word; language|N|||hfz-ba-word-kotoba.mp3
+@び|bi|dakuten||hfz-bi-sound.mp3
+ゆび|指|finger|N|||hfz-bi-word-yubi.mp3
+@ぶ|bu|dakuten||hfz-bu-sound.mp3
+えらぶ|選ぶ|to choose|VG|||hfz-bu-word-erabu.mp3
+@べ|be|dakuten||hfz-be-sound.mp3
+たべる|食べる|to eat|VI|||hfz-be-word-taberu.mp3
+@ぼ|bo|dakuten||hfz-bo-sound.mp3
+ぼうし|帽子|hat|N|||hfz-bo-word-boushi.mp3
+@ぱ|pa|dakuten||hfz-pa-sound.mp3
+しんぱい|心配|worry|SN|||hfz-pa-word-shinpai.mp3
+@ぴ|pi|dakuten||hfz-pi-sound.mp3
+えんぴつ|鉛筆|pencil|N|||hfz-pi-word-enpitsu.mp3
+@ぷ|pu|dakuten||hfz-pu-sound.mp3
+きっぷ|切符|ticket|N|||hfz-pu-word-kippu.mp3
+@ぺ|pe|dakuten||hfz-pe-sound.mp3
+いっぺん|一遍|once; one time|N|||hfz-pe-word-ippen.mp3
+@ぽ|po|dakuten||hfz-po-sound.mp3
+さんぽ|散歩|a walk|SN|||hfz-po-word-sanpo.mp3
+
+# --- youon ---
+@きゃ|kya|youon||hfz-kya-sound.mp3
+きゃく|客|guest, customer|N|||hfz-kya-word-kyaku.mp3
+@きゅ|kyu|youon||hfz-kyu-sound.mp3
+ちきゅう|地球|the Earth|N|||hfz-kyu-word-chikyuu.mp3
+@きょ|kyo|youon||hfz-kyo-sound.mp3
+きょう|今日|today|N|||hfz-kyo-word-kyou.mp3
+@しゃ|sha|youon||hfz-sha-sound.mp3
+でんしゃ|電車|train|N|||hfz-sha-word-densha.mp3
+@しゅ|shu|youon||hfz-shu-sound.mp3
+しゅうまつ|週末|weekend|N|||hfz-shu-word-shuumatsu.mp3
+@しょ|sho|youon||hfz-sho-sound.mp3
+ばしょ|場所|place|N|||hfz-sho-word-basho.mp3
+@ちゃ|cha|youon||hfz-cha-sound.mp3
+あかちゃん|赤ちゃん|baby|N|||hfz-cha-word-akachan.mp3
+@ちゅ|chu|youon||hfz-chu-sound.mp3
+ちゅうい|注意|caution, attention|SN|||hfz-chu-word-chuui.mp3
+@ちょ|cho|youon||hfz-cho-sound.mp3
+ちょっと|一寸|a little; just a moment|ADV|||hfz-cho-word-chotto.mp3
+@にゅ|nyu|youon||hfz-nyu-sound.mp3
+にゅうがく|入学|starting school|SN|||hfz-nyu-word-nyuugaku.mp3
+@ひゃ|hya|youon||hfz-hya-sound.mp3
+ひゃく|百|hundred|N|||hfz-hya-word-hyaku.mp3
+@ひょ|hyo|youon||hfz-hyo-sound.mp3
+もくひょう|目標|goal|N|||hfz-hyo-word-mokuhyou.mp3
+@みゃ|mya|youon|Rare in everyday words.|hfz-mya-sound.mp3
+さんみゃく|山脈|mountain range|N|||hfz-mya-word-sanmyaku.mp3
+@みょ|myo|youon||hfz-myo-sound.mp3
+みょうじ|名字|family name|N|||hfz-myo-word-myouji.mp3
+@りゃ|rya|youon|Rare in everyday words.|hfz-rya-sound.mp3
+しょうりゃく|省略|leaving out, omission|SN|||hfz-rya-word-shouryaku.mp3
+@りゅ|ryu|youon||hfz-ryu-sound.mp3
+りゅう|竜|dragon|N|||hfz-ryu-word-ryuu.mp3
+@りょ|ryo|youon||hfz-ryo-sound.mp3
+りょこう|旅行|trip, travel|SN|||hfz-ryo-word-ryokou.mp3
+@ぎゃ|gya|youon||hfz-gya-sound.mp3
+ぎゃくせつ|逆説|paradox|N|||hfz-gya-word-gyakusetsu.mp3
+@ぎゅ|gyu|youon||hfz-gyu-sound.mp3
+ぎゅうにく|牛肉|beef|N|||hfz-gyu-word-gyuuniku.mp3
+@ぎょ|gyo|youon||hfz-gyo-sound.mp3
+きんぎょ|金魚|goldfish|N|||hfz-gyo-word-kingyo.mp3
+@じゃ|ja|youon||hfz-ja-sound.mp3
+じゃま|邪魔|in the way, a nuisance|AN|Also a する noun: じゃまする (to disturb).||hfz-ja-word-jama.mp3
+@じゅ|ju|youon||hfz-ju-sound.mp3
+じゅぎょう|授業|class, lesson|N|||hfz-ju-word-jugyou.mp3
+@じょ|jo|youon||hfz-jo-sound.mp3
+じょうず|上手|good at|AN|The opposite is へた (bad at).||hfz-jo-word-jouzu.mp3
+@びゃ|bya|youon||hfz-bya-sound.mp3
+さんびゃく|三百|three hundred|N|ひゃく gets a ゛ after さん.||hfz-bya-word-sanbyaku.mp3
+@びょ|byo|youon||hfz-byo-sound.mp3
+びょういん|病院|hospital|N|||hfz-byo-word-byouin.mp3
+@ぴょ|pyo|youon||hfz-pyo-sound.mp3
+はっぴょう|発表|announcement, presentation|SN|||hfz-pyo-word-happyou.mp3

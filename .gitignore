@@ -1,0 +1,12 @@
+# Built files (the deck is attached to GitHub Releases instead)
+*.apkg
+
+# Python
+.venv/
+__pycache__/
+
+# JMdict zips used by verify_cards.py (download them yourself, see README)
+*.zip
+
+# The full Noto Sans JP that make_font.py downloads
+.cache/

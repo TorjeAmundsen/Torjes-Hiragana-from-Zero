@@ -1,0 +1,552 @@
+# Every word considered for every card. cards.txt has the one chosen for each card. This list has the others,
+# so you can see the alternatives when you want to swap a word. A few cards here were left out of the deck.
+#
+# The format is the one cards.txt uses, without the recordings, and with several word lines per card:
+#   @kana|romaji|section|note about the kana
+#   word in hiragana|usual spelling|meaning|word type|note|highlight
+# The first word is the original suggestion. Word-type codes are in cardlib.py.
+# Every word here is checked against the build-up rule, and the bundled font includes all of their characters,
+# so switching cards.txt to one of these words never needs a new font.
+@い|i|basic|いい is said as one long い (ii). Long vowels get their own cards later.
+いい|いい|good|ADJ
+@え|e|basic|
+いえ|家|house, home|N
+いいえ|いいえ|no|EXC
+@あ|a|basic|
+あい|愛|love|N
+ああ|ああ|ah; like that|EXC
+@お|o|basic|
+あお|青|blue (the colour)|N|あおい is the adjective form.
+あおい|青い|blue|ADJ
+おおい|多い|many, a lot|ADJ
+おい|おい|hey!|EXC
+@う|u|basic|
+うえ|上|up, above, on top|NP
+いう|言う|to say|VG
+あう|会う|to meet|VG
+@か|ka|basic|
+かお|顔|face|N
+かう|買う|to buy|VG
+あか|赤|red (the colour)|N
+いか|烏賊|squid|N
+@こ|ko|basic|
+ここ|ここ|here|DIR
+こえ|声|voice|N
+こい|恋|(romantic) love|N
+かこ|過去|the past|N
+@く|ku|basic|
+いく|行く|to go|VG|Its て-form is いって, the one exception in its group.
+かく|書く|to write|VG
+おく|置く|to put|VG
+あく|開く|to open (by itself)|VG
+@き|ki|basic|
+えき|駅|station|N
+あき|秋|autumn|N
+きく|聞く|to listen; to ask|VG
+いき|息|breath|N
+@け|ke|basic|
+いけ|池|pond|N
+けいき|景気|the economy, business conditions|N
+@た|ta|basic|
+うた|歌|song|N
+きた|北|north|N
+たけ|竹|bamboo|N
+こたえ|答え|answer|NV|From こたえる (to answer).
+かた|肩|shoulder|N
+@て|te|basic|
+て|手|hand|N
+あいて|相手|partner; opponent|N
+てき|敵|enemy|N
+@と|to|basic|
+おとこ|男|man|N
+おと|音|sound|N
+あと|後|after, later|NP
+とき|時|time, when|N
+@ち|chi|basic|Romaji "chi", not "ti".
+くち|口|mouth|N
+ちち|父|(my) father|N
+かたち|形|shape|N
+うち|家|home, (my) house|N
+@つ|tsu|basic|Romaji "tsu", like the end of "cats".
+つき|月|moon|N
+つくえ|机|desk|N
+くつ|靴|shoes|N
+あつい|暑い|hot (weather)|ADJ
+@さ|sa|basic|
+さけ|酒|alcohol, sake|N
+あさ|朝|morning|N
+かさ|傘|umbrella|N
+くさ|草|grass|N
+@す|su|basic|
+すき|好き|liked; (to) like|AN
+いす|椅子|chair|N
+すいか|西瓜|watermelon|N
+あす|明日|tomorrow|N
+@し|shi|basic|Romaji "shi", not "si".
+あし|足|foot, leg|N
+しお|塩|salt|N
+うし|牛|cow|N
+した|下|under, below|NP
+しかし|しかし|however|CONJ
+@せ|se|basic|
+せかい|世界|world|N
+あせ|汗|sweat|N
+せき|席|seat|N
+@そ|so|basic|
+そと|外|outside|NP
+うそ|嘘|lie|N
+そこ|そこ|there (near you)|DIR
+あそこ|あそこ|over there|DIR
+@な|na|basic|
+なつ|夏|summer|N
+さかな|魚|fish|N
+おとな|大人|adult|N
+なか|中|inside|NP
+あな|穴|hole|N
+@に|ni|basic|
+にく|肉|meat|N
+くに|国|country|N
+なに|何|what|NQ
+にし|西|west|N
+@ぬ|nu|basic|
+いぬ|犬|dog|N
+きぬ|絹|silk|N
+@ね|ne|basic|
+ねこ|猫|cat|N
+おかね|お金|money|N
+あね|姉|(my) older sister|N
+@の|no|basic|
+いのち|命|life|N
+きのこ|茸|mushroom|N
+この|この|this (thing here)|DIR
+つの|角|horn|N
+@ま|ma|basic|
+なまえ|名前|name|N
+いま|今|now|ADV
+まち|町|town|N
+うま|馬|horse|N
+しま|島|island|N
+@め|me|basic|
+あめ|雨|rain|N
+め|目|eye|N
+かめ|亀|turtle|N
+@も|mo|basic|
+きもち|気持ち|feeling|NV|気 (spirit) + もち, from もつ (to hold).
+もの|物|thing|N
+くも|雲|cloud|N
+もも|桃|peach|N
+@み|mi|basic|
+うみ|海|sea|N
+みみ|耳|ear|N
+みせ|店|shop|N
+みち|道|road, way|N
+いみ|意味|meaning|N
+@む|mu|basic|
+むし|虫|insect, bug|N
+さむい|寒い|cold (weather)|ADJ
+むすめ|娘|daughter|N
+むね|胸|chest|N
+@は|ha|basic|When it's the particle は, it's read "wa".
+はな|花|flower|N
+はは|母|(my) mother|N
+はなし|話|story, talk|NV|From はなす (to talk).
+はし|箸|chopsticks|N
+@ひ|hi|basic|
+ひと|人|person|N
+ひとつ|一つ|one (thing)|N
+ひま|暇|free time; not busy|AN
+ひみつ|秘密|secret|N
+@ふ|fu|basic|A soft sound between "f" and "h".
+ふく|服|clothes|N
+ふね|船|ship, boat|N
+ふたつ|二つ|two (things)|N
+@へ|he|basic|When it's the particle へ, it's read "e".
+へた|下手|bad at|AN|The opposite is じょうず (good at).
+へいき|平気|fine, no problem|AN
+へそ|臍|belly button|N
+@ほ|ho|basic|
+ほし|星|star|N
+ほね|骨|bone|N
+ほか|他|other|N
+@ら|ra|basic|The ら row sounds between "r" and "l", like a quick tap of the tongue.
+さくら|桜|cherry blossom|N
+そら|空|sky|N
+からい|辛い|spicy|ADJ
+てら|寺|(Buddhist) temple|N
+@り|ri|basic|
+とり|鳥|bird|N
+ひとり|一人|one person; alone|N
+ふたり|二人|two people|N
+もり|森|forest|N
+@る|ru|basic|
+くるま|車|car|N
+みる|見る|to see, to watch|VI
+する|する|to do|VX
+くる|来る|to come|VX
+はる|春|spring (season)|N
+ひる|昼|noon, daytime|N
+@れ|re|basic|
+これ|これ|this (thing)|DIR
+それ|それ|that (thing near you)|DIR
+あれ|あれ|that (thing over there)|DIR
+れい|例|example|N
+@ろ|ro|basic|
+いろ|色|colour|N
+ところ|所|place|N
+しろ|白|white (the colour)|N
+くろ|黒|black (the colour)|N
+ひろい|広い|wide, spacious|ADJ
+@や|ya|basic|
+やま|山|mountain|N
+へや|部屋|room|N
+やさい|野菜|vegetable|N
+おや|親|parent|N
+@ゆ|yu|basic|
+ゆき|雪|snow|N
+ゆめ|夢|dream|N
+ゆうき|勇気|courage|N
+@よ|yo|basic|
+よる|夜|night|N
+よむ|読む|to read|VG
+よこ|横|side|NP
+よい|良い|good|ADJ
+@わ|wa|basic|
+わたし|私|I, me|NI
+こわい|怖い|scary|ADJ
+かわ|川|river|N
+へいわ|平和|peace; peaceful|AN
+@ん|n|basic|Never starts a word.
+にほん|日本|Japan|N
+ほん|本|book|N
+みんな|皆|everyone|N
+せんせい|先生|teacher|N
+てんき|天気|weather|N
+@を|o|basic|Only used as a particle, and read "o". It marks what an action is done to.
+ほんを よむ|本を読む|to read a book|PHR
+えを かく|絵を描く|to draw a picture|PHR
+てを あらう|手を洗う|to wash your hands|PHR
+きを つけて|気を付けて|take care! be careful!|PHR
+あせを かく|汗をかく|to sweat|PHR
+うそを つく|嘘をつく|to tell a lie|PHR
+@っ|(double consonant)|sokuon|Small っ isn't read "tsu". It's a short pause that doubles the next consonant: きって = kit-te. Compare きて (come!) with きって (stamp).
+きって|切手|(postage) stamp|N
+かっこいい|格好いい|cool, good-looking|ADJ|
+もっと|もっと|more|ADV
+きっと|きっと|surely|ADV
+みっつ|三つ|three (things)|N
+やっと|やっと|finally, at last|ADV
+おっと|夫|(my) husband|N
+けっこう|結構|fine; quite; no thanks|AN
+はっきり|はっきり|clearly|ADV
+いっかい|一回|once, one time|N
+# --- Long vowels ---
+# Long-vowel cards teach a spelling pattern, not a kana, so their words don't have to contain the card's kana.
+# Their words need the highlight field, the part of the word to colour.
+@ああ|ā (long a)|long|An あ-sound followed by あ is held twice as long.
+おかあさん|お母さん|mother|N||かあ
+まあまあ|まあまあ|so-so|ADV||まあまあ
+@いい|ī (long i)|long|An い-sound followed by い is held twice as long. Length changes meaning: いえ (house) vs いいえ (no).
+おにいさん|お兄さん|older brother|N||にい
+ちいさい|小さい|small|ADJ||ちい
+@うう|ū (long u)|long|An う-sound followed by う is held twice as long. Later you'll see it after small ゅ too: きゅう (kyū).
+くうき|空気|air; the mood (of a room)|N||くう
+ふうせん|風船|balloon|N||ふう
+@えい / ええ|ē (long e)|long|A long え is usually written えい (とけい = tokē), but in a few words ええ (おねえさん).
+とけい|時計|clock, watch|N||けい
+せんせい|先生|teacher|N||せい
+きれい|綺麗|pretty; clean|AN||れい
+おねえさん|お姉さん|older sister|N|One of the few words written with ええ.|ねえ
+@おう / おお|ō (long o)|long|A long お is usually written おう (おとうさん = otōsan), but in a few words おお (おおきい). Length changes meaning: とり (bird) vs とおり (street). Later you'll see it after small ょ too: きょう (kyō).
+おとうさん|お父さん|father|N|Pairs with おかあさん (mother).|とう
+おおきい|大きい|big|ADJ|One of the few words written with おお.|おお
+こおり|氷|ice|N|One of the few words written with おお.|こお
+@が|ga|dakuten|
+えいが|映画|movie|N
+まんが|漫画|manga, comics|N
+てがみ|手紙|letter|N
+かがみ|鏡|mirror|N
+えがお|笑顔|smile, smiling face|N
+がっこう|学校|school|N
+がっかり|がっかり|disappointed|SN
+ありがとう|有難う|thank you|EXC
+すうがく|数学|maths|N
+@ぎ|gi|dakuten|
+みぎ|右|right (side)|NP
+かぎ|鍵|key|N
+うさぎ|兎|rabbit|N
+ぎん|銀|silver|N
+かいぎ|会議|meeting|N
+@ぐ|gu|dakuten|
+およぐ|泳ぐ|to swim|VG
+すぐ|直ぐ|right away|ADV
+いりぐち|入り口|entrance|N
+かぐ|家具|furniture|N
+ぐあい|具合|condition, how something is|N
+@げ|ge|dakuten|
+げんき|元気|healthy, energetic|AN
+かげ|影|shadow|N
+ひげ|髭|beard|N
+にんげん|人間|human|N
+あげる|上げる|to raise|VI
+@ご|go|dakuten|
+ごはん|ご飯|cooked rice; meal|N
+たまご|卵|egg|N
+えいご|英語|English (language)|N
+しごと|仕事|work, job|N
+ごご|午後|afternoon, p.m.|N
+@ざ|za|dakuten|
+ざんねん|残念|too bad, a pity|AN
+ひざ|膝|knee|N
+かざん|火山|volcano|N
+わざ|技|technique|N
+ざっし|雑誌|magazine|N
+@じ|ji|dakuten|
+じかん|時間|time; hour|N
+じしん|地震|earthquake|N
+ひつじ|羊|sheep|N
+もじ|文字|letter, character|N
+かじ|火事|fire (a building on fire)|N
+じっと|じっと|(staying) still|ADV
+おじいさん|お祖父さん|grandfather|N|Length matters: おじさん is "uncle".
+@ず|zu|dakuten|
+みず|水|water|N
+しずか|静か|quiet|AN
+ちず|地図|map|N
+かならず|必ず|without fail|ADV
+ずっと|ずっと|all along; much (more)|ADV
+@ぜ|ze|dakuten|
+かぜ|風|wind|N|The same sound also means "a cold" (風邪).
+しぜん|自然|nature|N
+ごぜん|午前|morning, a.m.|N
+ぜひ|是非|by all means|ADV
+@ぞ|zo|dakuten|
+かぞく|家族|family|N
+ぞう|象|elephant|N
+なぞ|謎|mystery|N
+れいぞうこ|冷蔵庫|fridge|N
+@だ|da|dakuten|
+ともだち|友達|friend|N
+からだ|体|body|N
+ひだり|左|left (side)|NP
+なみだ|涙|tears|N
+くだもの|果物|fruit|N
+@ぢ|ji|dakuten|Sounds the same as じ. Rare: mostly in words where ち gets a ゛, like はな + ち.
+はなぢ|鼻血|nosebleed|N
+ちぢむ|縮む|to shrink|VG
+みぢか|身近|close to you, familiar|AN
+@づ|zu|dakuten|Sounds the same as ず. Mostly in words where つ gets a ゛, like つ + つく.
+つづく|続く|to continue|VG
+きづく|気付く|to notice|VG
+てづくり|手作り|handmade|N
+こづつみ|小包|parcel|N
+@で|de|dakuten|
+でんわ|電話|phone; phone call|SN
+でぐち|出口|exit|N
+うで|腕|arm|N
+おもいで|思い出|memory (of something)|NV|From おもう (to think) + でる (to come out).
+でんき|電気|electricity; the lights|N
+@ど|do|dakuten|
+まど|窓|window|N
+こども|子供|child|N
+みどり|緑|green (the colour)|N
+どこ|何処|where?|DIRQ
+なんど|何度|how many times|N
+@ば|ba|dakuten|
+ことば|言葉|word; language|N
+そば|蕎麦|soba noodles|N|そば also means "nearby" (側).
+たとえば|例えば|for example|SET|たとえる (to compare) + ば (if).
+ひろば|広場|plaza, square|N
+ばん|晩|evening|N
+おばあさん|お祖母さん|grandmother|N|Length matters: おばさん is "aunt".
+@び|bi|dakuten|
+びっくり|びっくり|surprised|SN|びっくりする: to be surprised.
+ゆび|指|finger|N
+はなび|花火|fireworks|N
+くび|首|neck|N
+たび|旅|trip, journey|N
+あそび|遊び|play, fun|NV|From あそぶ (to play).
+ゆうびん|郵便|mail, post|N
+@ぶ|bu|dakuten|
+ぜんぶ|全部|all, everything|N
+あぶない|危ない|dangerous|ADJ
+えらぶ|選ぶ|to choose|VG
+よぶ|呼ぶ|to call|VG
+きぶん|気分|mood|N
+@べ|be|dakuten|
+たべもの|食べ物|food|NV|From たべる (to eat) + もの (thing).
+たべる|食べる|to eat|VI
+べんとう|弁当|bento, boxed lunch|N
+かべ|壁|wall|N
+なべ|鍋|pot; hot pot|N
+べんり|便利|convenient|AN
+@ぼ|bo|dakuten|
+ぼうし|帽子|hat|N
+そぼ|祖母|(my) grandmother|N
+きぼう|希望|hope|N
+のぼる|登る|to climb|VG|Ends in る but is godan.
+@ぱ|pa|dakuten|
+いっぱい|一杯|full; a lot|ADV
+しんぱい|心配|worry|SN
+かんぱい|乾杯|cheers!|SN|Also a する noun: かんぱいする (to toast).
+さんぱつ|散髪|haircut|SN
+しっぱい|失敗|failure, mistake|SN
+はっぱ|葉っぱ|leaf|N
+@ぴ|pi|dakuten|
+えんぴつ|鉛筆|pencil|N
+ぴかぴか|ぴかぴか|sparkling, shiny|SFX
+いっぴき|一匹|one (small animal)|N|ひき becomes ぴき after いっ.
+@ぷ|pu|dakuten|
+きっぷ|切符|ticket|N
+てんぷら|天ぷら|tempura|N
+せんぷうき|扇風機|electric fan|N
+まんぷく|満腹|full (stomach)|N
+いっぷん|一分|one minute|N|ふん becomes ぷん after いっ.
+@ぺ|pe|dakuten|
+てっぺん|天辺|the top, summit|N
+ほっぺた|頬っぺた|cheek|N
+ぺらぺら|ぺらぺら|fluent (in a language)|SFX
+ぺこぺこ|ぺこぺこ|starving|SFX
+かんぺき|完璧|perfect|AN
+いっぺん|一遍|once; one time|N
+いっぺんに|一遍に|all at once|ADV
+いっぺん|一変|complete change|SN|Sounds the same as いっぺん (once), written differently.
+@ぽ|po|dakuten|
+さんぽ|散歩|a walk|SN
+たんぽぽ|たんぽぽ|dandelion|N
+ぶんぽう|文法|grammar|N
+しんぽ|進歩|progress|SN
+しっぽ|尻尾|tail|N
+いっぽ|一歩|one step|N
+@きゃ|kya|youon|
+きゃく|客|guest, customer|N
+かんきゃく|観客|audience|N
+@きゅ|kyu|youon|
+やきゅう|野球|baseball|N
+きゅう|九|nine|N
+ちきゅう|地球|the Earth|N
+@きょ|kyo|youon|
+きょう|今日|today|N
+きょうみ|興味|interest (in something)|N
+きょり|距離|distance|N
+きょねん|去年|last year|N
+とうきょう|東京|Tokyo|N
+@しゃ|sha|youon|
+しゃしん|写真|photo|N
+でんしゃ|電車|train|N
+かいしゃ|会社|company|N
+いしゃ|医者|doctor|N
+じどうしゃ|自動車|car, automobile|N
+@しゅ|shu|youon|
+しゅみ|趣味|hobby|N
+しゅくだい|宿題|homework|N
+しゅうまつ|週末|weekend|N
+せんしゅ|選手|player, athlete|N
+しゅっぱつ|出発|departure|SN
+@しょ|sho|youon|
+いっしょ|一緒|together|N|Usually いっしょに (together with).
+ばしょ|場所|place|N
+じしょ|辞書|dictionary|N
+しょくじ|食事|meal|SN
+さいしょ|最初|first, beginning|N
+としょかん|図書館|library|N
+@ちゃ|cha|youon|
+おちゃ|お茶|tea|N
+あかちゃん|赤ちゃん|baby|N
+おもちゃ|玩具|toy|N
+ちゃいろ|茶色|brown|N
+@ちゅ|chu|youon|
+ちゅうい|注意|caution, attention|SN
+うちゅう|宇宙|space, the universe|N
+とちゅう|途中|on the way|N
+ちゅうもん|注文|order (at a shop)|SN
+@ちょ|cho|youon|
+ちょっと|一寸|a little; just a moment|ADV
+ちょうど|丁度|exactly|ADV
+ちょきん|貯金|savings|SN
+ちょうし|調子|condition, how things are going|N
+@にゃ|nya|youon|Mostly found in cat sounds and a few loanwords.
+にゃあ|にゃあ|meow|SFX
+こんにゃく|蒟蒻|konnyaku (a jelly-like food)|N
+@にゅ|nyu|youon|
+にゅういん|入院|being in hospital|SN
+にゅうがく|入学|starting school|SN
+ゆにゅう|輸入|import|SN
+@にょ|nyo|youon|Rare in everyday words.
+にょろにょろ|にょろにょろ|wriggling (like a snake)|SFX
+にょうぼう|女房|(my) wife (old-fashioned)|N
+@ひゃ|hya|youon|
+ひゃく|百|hundred|N
+@ひゅ|hyu|youon|Rare: mostly in sound effects and katakana loanwords.
+ひゅうひゅう|ひゅうひゅう|whistling (of wind)|SFX
+@ひょ|hyo|youon|
+もくひょう|目標|goal|N
+だいひょう|代表|representative|SN
+ひょうげん|表現|expression|SN
+@みゃ|mya|youon|Rare in everyday words.
+みゃく|脈|pulse|N
+さんみゃく|山脈|mountain range|N
+じんみゃく|人脈|(personal) connections, network|N
+どうみゃく|動脈|artery|N
+みゃくはく|脈拍|pulse (rate)|N
+@みゅ|myu|youon|Almost only in katakana loanwords (ミュージック, music). Skipping it is fine.
+@みょ|myo|youon|
+びみょう|微妙|iffy, so-so; subtle|AN
+みょうじ|名字|family name|N
+きみょう|奇妙|strange|AN
+@りゃ|rya|youon|Rare in everyday words.
+りゃく|略|abbreviation|N
+しょうりゃく|省略|leaving out, omission|SN
+せんりゃく|戦略|strategy|N
+@りゅ|ryu|youon|
+りゅう|竜|dragon|N
+りゅうがく|留学|studying abroad|SN
+りゅうこう|流行|trend, fashion|SN
+@りょ|ryo|youon|
+りょこう|旅行|trip, travel|SN
+りょうり|料理|cooking; dish|SN
+むりょう|無料|free (of charge)|N
+どりょく|努力|effort|SN
+@ぎゃ|gya|youon|
+ぎゃく|逆|reverse, the opposite|N
+ぎゃくてん|逆転|turnaround, reversal|SN
+ぎゃくしゅう|逆襲|counterattack|SN
+ぎゃくこうか|逆効果|backfiring, the opposite effect|N
+ぎゃくせつ|逆説|paradox|N
+@ぎゅ|gyu|youon|
+ぎゅうにゅう|牛乳|milk|N
+ぎゅうにく|牛肉|beef|N
+ぎゅうどん|牛丼|beef bowl|N
+ぎゅっと|ぎゅっと|tightly (hug, squeeze)|ADV
+@ぎょ|gyo|youon|
+きんぎょ|金魚|goldfish|N
+ぎょうれつ|行列|line, queue|N
+そつぎょう|卒業|graduation|SN
+@じゃ|ja|youon|
+じゃま|邪魔|in the way, a nuisance|AN|Also a する noun: じゃまする (to disturb).
+じんじゃ|神社|(Shinto) shrine|N
+かんじゃ|患者|patient|N
+@じゅ|ju|youon|
+じゅう|十|ten|N
+じゅんび|準備|preparation|SN
+じゅぎょう|授業|class, lesson|N
+じゅうぶん|十分|enough|AN
+@じょ|jo|youon|
+じょうず|上手|good at|AN|The opposite is へた (bad at).
+じょせい|女性|woman|N
+じょうぶ|丈夫|sturdy; healthy|AN
+@びゃ|bya|youon|
+さんびゃく|三百|three hundred|N|ひゃく gets a ゛ after さん.
+なんびゃく|何百|hundreds (of)|N
+@びゅ|byu|youon|Rare: mostly in sound effects.
+びゅうびゅう|びゅうびゅう|howling (of wind)|SFX
+@びょ|byo|youon|
+びょういん|病院|hospital|N
+びょうき|病気|illness, sick|N
+@ぴゃ|pya|youon|Mostly in numbers, after a small っ.
+ろっぴゃく|六百|six hundred|N|ひゃく becomes ぴゃく after ろっ.
+はっぴゃく|八百|eight hundred|N|ひゃく becomes ぴゃく after はっ.
+@ぴゅ|pyu|youon|Rare: mostly in sound effects.
+ぴゅう|ぴゅう|whoosh|SFX
+@ぴょ|pyo|youon|
+ぴょんぴょん|ぴょんぴょん|hopping|SFX
+はっぴょう|発表|announcement, presentation|SN
