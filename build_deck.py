@@ -38,7 +38,7 @@ DESCRIPTION = """\
 <li>Come back every day until Anki says you're done. Missed days pile up.</li>
 </ol>
 <p>Turn on FSRS in the deck options, under the gear or Options at the bottom of this page. It schedules reviews better.
-Credits are on <a href="https://github.com/TorjeAmundsen">GitHub</a>.</p>
+Credits are on <a href="https://github.com/TorjeAmundsen/Torjes-Hiragana-from-Zero#credits-and-licences">GitHub</a>.</p>
 """
 
 FIELDS = ["Kana", "Romaji", "KanaNote", "Word", "WordHighlighted", "Spelling", "Meaning",
